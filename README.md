@@ -60,6 +60,29 @@ I enjoy working with data to identify patterns, generate meaningful insights, an
 - Applying SQL concepts including JOINs, subqueries and CTEs.
 
 ---
+## 🏢 Virtual Job Simulations
+
+### 1. Deloitte – Data Analytics Job Simulation
+**Platform:** Forage  
+**Completion:** March 2026
+
+**Areas Covered:**
+- Data Analysis
+- Forensic Technology
+
+📜 Certificate of Completion
+
+### 2. Tata – Data Visualisation: Empowering Business with Effective Insights
+**Platform:** Forage  
+**Completion:** August 2026
+
+**Practical Tasks Completed:**
+- Framing the Business Scenario
+- Choosing the Right Visuals
+- Creating Effective Visuals
+- Communicating Insights and Analysis
+
+📜 Certificate of Completion
 
 ## 📜 Certifications & Learning
 
