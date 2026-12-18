@@ -62,31 +62,16 @@ I enjoy working with data to identify patterns, generate meaningful insights, an
 ---
 ## 🏢 Virtual Job Simulations
 
-### 1. Deloitte – Data Analytics Job Simulation
-**Platform:** Forage  
-**Completion:** March 2026
+### Deloitte – Data Analytics Job Simulation
+**Platform:** Forage | **Completed:** March 2026
 
-**Areas Covered:**
-- Data Analysis
-- Forensic Technology
+- Gained practical exposure to Data Analysis and Forensic Technology through job simulation tasks.
 
-📜 Certificate of Completion
+### Tata – Data Visualisation: Empowering Business with Effective Insights
+**Platform:** Forage | **Completed:** August 2026
 
-### 2. Tata – Data Visualisation: Empowering Business with Effective Insights
-**Platform:** Forage  
-**Completion:** August 2026
-
-**Practical Tasks Completed:**
-- Framing the Business Scenario
-- Choosing the Right Visuals
-- Creating Effective Visuals
-- Communicating Insights and Analysis
-
-📜 Certificate of Completion
-
-## 📜 Certifications & Learning
-
-- Infosys Springboard – Completed
+- Practiced framing business scenarios and selecting appropriate visualizations.
+- Created effective visuals and communicated analytical insights.
 
 ---
 
