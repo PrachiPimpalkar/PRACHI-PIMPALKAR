@@ -74,6 +74,11 @@ I enjoy working with data to identify patterns, generate meaningful insights, an
 - Created effective visuals and communicated analytical insights.
 
 ---
+## 📜 Certifications & Professional Development
+
+- **Deloitte – Data Analytics Job Simulation** | Forage | March 2026
+- **Tata – Data Visualisation: Empowering Business with Effective Insights** | Forage | August 2026
+- **Infosys Springboard – Data Analytics Programme** | Completed
 
 ## 📊 My GitHub Activity
 
